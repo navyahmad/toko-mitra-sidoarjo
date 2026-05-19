@@ -81,9 +81,9 @@ Proyek ini telah dilengkapi dengan akun bawaan (seeder) agar Anda dapat langsung
 ---
 
 ## 📄 Lisensi
-Hak Cipta &copy; 2026. Proyek ini merupakan hak kekayaan intelektual tim untuk perlombaan OLIVIA 2026.
+Hak Cipta &copy; 2026. Proyek ini merupakan hak kekayaan intelektual tim untuk perlombaan Web Creation Competition 2026.
 
 ---
 <p align="center">
-  <i>Dibuat dengan ❤️ untuk kemajuan UMKM Sidoarjo.</i>
+  <i>Dibuat oleh Navyahmad.</i>
 </p>
