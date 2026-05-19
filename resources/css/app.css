@@ -1,0 +1,96 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* Welcome hero section css */
+@keyframes heroFloat {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.hero-float {
+    animation: heroFloat 4s ease-in-out infinite;
+}
+
+@keyframes blobSpin {
+    0% { transform: rotate(0deg) scale(1); }
+    33% { transform: rotate(120deg) scale(1.05); }
+    66% { transform: rotate(240deg) scale(0.97); }
+    100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes blobSpinReverse {
+    0% { transform: rotate(0deg) scale(1); }
+    33% { transform: rotate(-120deg) scale(1.04); }
+    66% { transform: rotate(-240deg) scale(0.96); }
+    100% { transform: rotate(-360deg) scale(1); }
+}
+
+.blob-spin { animation: blobSpin 22s linear infinite; }
+.blob-spin-reverse { animation: blobSpinReverse 18s linear infinite; }
+
+/* Gambar hero: responsif penuh */
+#hero-img-wrap {
+    width: 340px;
+    height: 340px;
+}
+
+@media (min-width: 640px) {
+    #hero-img-wrap {
+        width: 380px;
+        height: 380px;
+    }
+}
+
+@media (min-width: 768px) {
+    #hero-img-wrap {
+        width: 420px;
+        height: 420px;
+    }
+}
+
+@media (min-width: 1024px) {
+    #hero-img-wrap {
+        width: 480px;
+        height: 480px;
+    }
+}
+
+@media (min-width: 1280px) {
+    #hero-img-wrap {
+        width: 520px;
+        height: 520px;
+    }
+}
+
+/* Ring pulse animation */
+@keyframes ringPulse {
+    0%,
+    100% {
+        transform: scale(1.06);
+        opacity: 0.15;
+        box-shadow: 0 0 0 0 rgba(251, 146, 60, 0.4);
+    }
+    50% {
+        transform: scale(1.09);
+        opacity: 0.25;
+        box-shadow: 0 0 20px 10px rgba(251, 146, 60, 0.1);
+    }
+}
+
+.ring-pulse {
+    animation: ringPulse 4s ease-in-out infinite;
+}
